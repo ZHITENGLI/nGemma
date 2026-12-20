@@ -1,0 +1,44 @@
+{
+  "E2B": {
+    "revision": "433813a669639fd7eaa83155828e9000ed357d53",
+    "config_sha256": "e5faef0dd1a8f2437f6010721146b85433eaa90e679ef011e803c7ffefae73b8",
+    "gain_sha256": "57f0ce227324d684675d05214b3968a99de58d83bcfe06cea25a7a8bc02bd5cc",
+    "headers": {
+      "model.safetensors": "12740d6fe7a66b316040fa4d77471a8e1809498a71992b3364a6d5417d10662e"
+    }
+  },
+  "E4B": {
+    "revision": "11b8250ef59eb3ebc5dae7b21144d7b84f2c06dd",
+    "config_sha256": "f27a045f32c39fb9cd930204920de6b0962810cf09929a8810901ffaec780f20",
+    "gain_sha256": "8abf0b0f7a1b9f88106a42cbfb45907a5e2704b0f8948d2785b721cb6e75e19a",
+    "headers": {
+      "model.safetensors": "3d3bfac0fbdf7bd65981df4033efb7690240a8fe6f92eb2f3e3846b289a6f994"
+    }
+  },
+  "12B": {
+    "revision": "1a2c7729392586f5ecddae8807ee2ef741eabb9a",
+    "config_sha256": "14f38c5492ffc9cbcdf808647ca0c025bb5b9b4eb737526347134d500ace6098",
+    "gain_sha256": "bfe0af19923f26ce4d234f3bbf9055ec8679d8e48acbf2e12ded3ff0e08f51b7",
+    "headers": {
+      "model.safetensors": "d8b49f990225888acc5734bd55e2c269404d24b5a7dc2d3122be4f75500d8fb4"
+    }
+  },
+  "26B-A4B": {
+    "revision": "24548b62aa021d562695c04aaf7758a1ea47990b",
+    "config_sha256": "0364256c5de7863a22b5dd666043d542d42b681c02fd83eb67dc7b483d859e96",
+    "gain_sha256": "3bc33a1d1549eab30e8a4ba44b40b7758e63636ef9ec0837709591047bdb4434",
+    "headers": {
+      "model-00001-of-00002.safetensors": "48087ee1de3c7c90b0081ce4698fc27306b76251f231d9f7c5c7ec05298ce911",
+      "model-00002-of-00002.safetensors": "4d5c4cf44a75d3d2b709a2a14a2e01288d9f6731b3328538654f6836882b5423"
+    }
+  },
+  "31B": {
+    "revision": "5bbc2fb1c1b2c611d06e3d9f23c170ba21659d89",
+    "config_sha256": "6a81841cad2b6ba06841e23c6afb5f0a27827bc12c64328ffa6338831a21267e",
+    "gain_sha256": "b48ca0e37c5277fc3a45a658ca7ab53c284fe38cf8db60f1d51d9de199a4d36f",
+    "headers": {
+      "model-00001-of-00002.safetensors": "a58b10bc7e2ec1c7d062896e71f69466c8981440cab7a045510fb997e4b91bc9",
+      "model-00002-of-00002.safetensors": "2b82d9b263de66d77efdc15b56743d5d3b1cfb1ee4587acdd836c54c7eadfb42"
+    }
+  }
+}

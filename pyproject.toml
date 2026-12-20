@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ngemma"
+version = "0.1.0"
+description = "Reproduce the shared scale sequence and recover the Hyperball geometry of Gemma 4 Base"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Zhiteng Li" }]
+dependencies = ["numpy>=1.26"]
+
+[project.urls]
+Source = "https://github.com/ZHITENGLI/nGemma"
+Article = "https://zhitengli.github.io/blog/2026/gemma-4-hyperball/"
+
+[project.scripts]
+ngemma = "ngemma.__main__:main"
+
+[tool.setuptools]
+packages = ["ngemma"]
+
+[tool.setuptools.package-data]
+ngemma = ["data/*.csv", "data/*.json"]
+
+[tool.black]
+line-length = 96
+target-version = ["py310"]

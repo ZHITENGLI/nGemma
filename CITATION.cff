@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying article when using nGemma."
+title: nGemma
+version: 0.1.0
+type: software
+license: Apache-2.0
+repository-code: https://github.com/ZHITENGLI/nGemma
+url: https://zhitengli.github.io/blog/2026/gemma-4-hyperball/
+authors:
+  - family-names: Li
+    given-names: Zhiteng
+preferred-citation:
+  title: "nGemma: Recovering the Hyperball Geometry of Gemma 4"
+  type: blog
+  authors:
+    - family-names: Li
+      given-names: Zhiteng
+  year: 2026
+  date-published: 2026-12-19
+  url: https://zhitengli.github.io/blog/2026/gemma-4-hyperball/
