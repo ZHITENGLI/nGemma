@@ -14,6 +14,10 @@ Each vertical stroke is a measured group. The right panel magnifies deviations *
 
 ## Reproduce it in a minute
 
+[Open in Colab](https://colab.research.google.com/github/ZHITENGLI/nGemma/blob/main/reproduce.ipynb) · [View the notebook on GitHub](reproduce.ipynb)
+
+The notebook independently reproduces the headline counts with JAX and the standard normal quantile. Try changing the seed in the last code cell. Outside a checkout it fetches just the 348 KiB table from a pinned commit.
+
 Use Python 3.10+ and NumPy. The experiment runs on a CPU with the [included radius table](ngemma/data/projection-radii.csv). No model download, GPU or account is required.
 
 ```bash

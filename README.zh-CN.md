@@ -14,6 +14,10 @@
 
 ## 一分钟复现
 
+[在 Colab 中运行](https://colab.research.google.com/github/ZHITENGLI/nGemma/blob/main/reproduce.ipynb) · [在 GitHub 查看笔记本](reproduce.ipynb)
+
+笔记本直接用 JAX 和标准正态分布的分位数函数独立复现上面的结果。可以在最后一个代码单元里换个 seed 试试。在 Colab 上运行时，只需读取固定版本的 348 KiB 半径表。
+
 准备 Python 3.10 以上版本和 NumPy 即可。仓库附带[每张矩阵的原始半径](ngemma/data/projection-radii.csv)，在 CPU 上就能重算，无需模型权重、GPU 或登录账号。
 
 ```bash
