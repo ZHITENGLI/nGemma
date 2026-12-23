@@ -81,6 +81,10 @@ python -m ngemma export "$MODEL" ./nGemma-E2B
 
 The exporter preserves storage precision and copies unaffected tensors byte for byte. Rounding, the fixed ε and nominal Q/K gain products can change logits. Small changes can also switch top-k experts. See [checkpoint support, tests and precision](docs/reproduce.md).
 
+## Follow the remaining norm deficit
+
+[Reproduce the checkpoint analysis](analysis/averaging/) with two offline commands. Compare low-bit rounding with norm deficits in 615 dense projections, then explore initial directions by layer and token frequency. The [second article](https://zhitengli.github.io/blog/2026/gemma-4-averaging/) explains which angles depend on the averaging hypothesis.
+
 ## Attribution and license
 
 This independent analysis uses publicly released checkpoints. [Google DeepMind](https://huggingface.co/google) provides the [five source models](docs/reproduce.md#source-models). The [article](https://zhitengli.github.io/blog/2026/gemma-4-hyperball/#family) also discusses [qflen’s independent work on Gemma 3](https://github.com/qflen/gemma3-weight-forensics).

@@ -81,6 +81,10 @@ python -m ngemma export "$MODEL" ./nGemma-E2B
 
 导出保留原存储精度，未改动的张量逐字节复制。重新舍入、保留原始 ε 和恢复标称 Q/K 增益乘积都会影响 logits。微小变化也可能改变 top-k 专家选择。[支持的版本、精度和验证方法](docs/reproduce.md)
 
+## 剩下的范数缺口来自哪里
+
+[两条命令离线复现](analysis/averaging/README.zh-CN.md) 615 张稠密投影的末位计数与缺口关系，按层、模块和词频查看转角。[第二篇文章](https://zhitengli.github.io/blog/2026/gemma-4-averaging/zh/)解释了哪些结论依赖合并假设。
+
 ## 来源和许可
 
 本项目独立分析 [Google DeepMind](https://huggingface.co/google) 公开发布的[五款模型](docs/reproduce.md#source-models)。博客的[相关章节](https://zhitengli.github.io/blog/2026/gemma-4-hyperball/zh/#family)也介绍了 [qflen 在 Gemma 3 上的独立工作](https://github.com/qflen/gemma3-weight-forensics)。
